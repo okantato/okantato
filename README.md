@@ -27,6 +27,7 @@
 <img src="https://img.shields.io/badge/Stripe-545454?style=flat&labelColor=545454&logo=stripe&logoColor=white"/>
 </div>
 
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/okantato/okantato/output/pacman-contribution-graph-dark.svg">
