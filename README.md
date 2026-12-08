@@ -1,4 +1,3 @@
-<img align="right" src="assets/download.gif" width="300">
 
 <br>
 <br>
@@ -26,13 +25,6 @@
 <img src="https://komarev.com/ghpvc/?username=tatodev&style=flat&color=313131&label=views&abbreviated=true"/>
 </div>
 
-## Projetos em destaque
-
-- **CRM**: CRM em Ruby on Rails para captação, qualificação e conversão de clientes, com dashboards, relatórios e filas assíncronas com Sidekiq e Redis, além de integrações com RD Station e WhatsApp.
-- **Educa - Plataforma de Ensino a Distância**: plataforma multi-tenant para gestão e distribuição de conteúdos educacionais, com controle de acesso por perfis (RBAC), APIs REST e otimização de performance com SQL, índices e cache.
-- **Finance-AI**: plataforma SaaS que recebe dados financeiros pelo WhatsApp e gera relatórios mensais automatizados com OpenAI, com exportação em PDF e pagamentos via Stripe.
-
-## Contribuições em Pac-Man
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/okantato/okantato/output/pacman-contribution-graph-dark.svg">
