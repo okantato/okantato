@@ -4,10 +4,6 @@
 <br>
 <img align="right" src="assets/download.gif" width="300">
 <br>
-![Tocando agora no Spotify](https://raw.githubusercontent.com/okantato/spotify-now-playing/main/now-playing.svg)
-
-<br>
-<br>
 <br>
 <br>
 <img src="https://img.shields.io/static/v1?label=Overview&message=tatodev&color=gray&style=flat&logo=GitHub" alt="Static GitHub"> <img src="https://komarev.com/ghpvc/?username=tatodev&style=flat&color=313131&label=views&abbreviated=true"/>
@@ -37,4 +33,8 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/okantato/okantato/output/pacman-contribution-graph.svg">
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/okantato/okantato/output/pacman-contribution-graph.svg">
 </picture>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/okantato/spotify-now-playing/main/now-playing.svg" alt="Tocando agora no Spotify"/>
+</p>
 
