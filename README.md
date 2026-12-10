@@ -3,6 +3,8 @@
 <br>
 <br>
 <img align="right" src="assets/download.gif" width="300">
+<br>
+![Tocando agora no Spotify](https://raw.githubusercontent.com/okantato/spotify-now-playing/main/now-playing.svg)
 
 <br>
 <br>
