@@ -3,7 +3,7 @@
 <br>
 <br>
 <img align="right" src="assets/download.gif" width="300">
-(https://raw.githubusercontent.com/okantato/spotify-now-playing/main/now-playing.svg)
+
 <br>
 <br>
 <br>
